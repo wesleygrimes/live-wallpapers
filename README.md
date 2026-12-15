@@ -26,6 +26,8 @@ curl -fsSL https://github.com/wesleygrimes/live-wallpapers/raw/HEAD/install.sh |
 Choose **Solar** for local sunrise and sunset or **Clock** for a fixed schedule. Then pick **Main display**, **All displays**, or **Download only**. Press Return twice for Solar on your main display, or type `q` to cancel.
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="docs/install-mobile.png">
+  <source media="(max-width: 600px)" srcset="docs/install-mobile.gif">
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/install-static.png">
   <img src="docs/install.gif" alt="A terminal replay of the guided installer. Choose 1 for Solar and 3 for Download only. The installer verifies the file and leaves the desktop unchanged.">
 </picture>

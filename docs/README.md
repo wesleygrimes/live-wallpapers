@@ -38,3 +38,5 @@ agg --font-size 24 --line-height 1.30 --fps-cap 25 --last-frame-duration 3 \
   --theme '101b20,f2e8d5,101b20,d76262,b6d579,f0ae69,7aaad5,ae97cc,83b3b5,e8e0d5,53615c,e9968a,bed99a,ffd496,92c2eb,ddb8da,a4d4d5,fff8ed' \
   docs/install.cast docs/install.gif
 ```
+
+For the mobile version, pass `--cols 52 --rows 24` and write to `docs/install-mobile.gif`. The narrower terminal wraps the command onto two lines.
