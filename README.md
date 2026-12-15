@@ -25,6 +25,13 @@ curl -fsSL https://github.com/wesleygrimes/live-wallpapers/raw/HEAD/install.sh |
 
 Choose **Solar** for local sunrise and sunset or **Clock** for a fixed schedule. Then pick **Main display**, **All displays**, or **Download only**. Press Return twice for Solar on your main display, or type `q` to cancel.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/install-static.png">
+  <img src="docs/install.gif" alt="A terminal replay of the guided installer. Choose 1 for Solar and 3 for Download only. The installer verifies the file and leaves the desktop unchanged.">
+</picture>
+
+<sub>Recorded with <a href="https://asciinema.org/">asciinema</a> · <a href="docs/#replay-the-install">Replay it in your terminal</a></sub>
+
 The [installer](install.sh) saves one HEIC in `~/Pictures/Live Wallpapers/` and verifies its SHA-256 checksum. No `sudo` or developer tools required.
 
 <details>
@@ -57,4 +64,6 @@ To remove it, choose another wallpaper and delete the HEIC.
 
 ## The collection
 
-Blue Ridge Workshop is the first scene. Omarchy and iPhone editions are planned. Each scene has its own [artwork](blue-ridge-workshop/artwork/), [preview](blue-ridge-workshop/preview/) and [platform files](blue-ridge-workshop/macos/).
+Blue Ridge Workshop is the first scene. Omarchy and iPhone editions are planned.
+
+[Explore the artwork](blue-ridge-workshop/artwork/) · [Build the macOS files](blue-ridge-workshop/macos/) · [Add a scene](docs/#add-a-scene)
