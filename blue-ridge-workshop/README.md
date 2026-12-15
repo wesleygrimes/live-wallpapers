@@ -16,9 +16,9 @@ The loop above fits a day into 15 seconds. On your Mac, the light changes in 16 
 | [Solar](macos/blue-ridge-workshop-solar.heic?raw=true) | Local sunrise and sunset. On short winter days the sun may stay too low for the brightest scenes. |
 | [Clock](macos/blue-ridge-workshop-clock.heic?raw=true) | Fixed local times. The lamp lights the shop alone from 8 PM to 5 AM. |
 
-[Use the guided installer](../#install-on-macos) or save one HEIC in Pictures. To set it by hand, drag the file onto the thumbnail in **System Settings → Wallpaper**. Select **Dynamic** if a style menu appears. Keep the HEIC where you saved it.
+[Use the guided installer](https://github.com/wesleygrimes/live-wallpapers#install-on-macos) or save one HEIC in Pictures. To set it by hand, drag the file onto the thumbnail in **System Settings → Wallpaper**. Select **Dynamic** if a style menu appears. Keep the HEIC where you saved it.
 
-If you want the lamp on all day, choose the dark still. The light still shows morning sun on the drawers. To return to the daily cycle, choose **Dynamic**.
+For lamplight all day, choose **Dark (Still)** if available. Choose **Light (Still)** for morning sun on the drawers. To return to the daily cycle, choose **Dynamic**.
 
 If the wallpaper stays on one scene, select a built-in dynamic wallpaper first. Set its style to **Dynamic**, then reapply your HEIC. See [Apple's wallpaper guide](https://support.apple.com/en-ie/guide/mac-help/mchlp3013/27/mac/27) and [Equinox troubleshooting](https://github.com/rlxone/Equinox#faq).
 
