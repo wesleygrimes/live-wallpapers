@@ -4,21 +4,27 @@ Morning light falls across the workbench, shifts toward the table saw in the aft
 
 ## Install on macOS
 
-Paste this into Terminal to install **Workshop Solar** and set it on your primary display.
+Paste this into Terminal for **Workshop Solar on your primary display**.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/wesleygrimes/workshop-dynamic-wallpaper/main/install.sh | sh
+curl -fsSL https://github.com/wesleygrimes/workshop-dynamic-wallpaper/raw/main/install.sh | sh
 ```
 
-Prefer fixed hours? This version switches to lamplight at 8 PM and starts the morning at 5 AM.
+For **Workshop Solar on all displays**, use this command.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/wesleygrimes/workshop-dynamic-wallpaper/main/install.sh | sh -s -- --clock
+curl -fsSL https://github.com/wesleygrimes/workshop-dynamic-wallpaper/raw/main/install.sh | sh -s all
 ```
 
-The [installer](install.sh) downloads one HEIC to `~/Pictures/Workshop/`, checks its SHA-256, then asks macOS to apply it. It reuses a matching file and leaves a different file at the same path alone. No `sudo`, developer tools, or background app required.
+For a fixed schedule or a download only, replace the part after the pipe (`|`).
 
-To set every connected display, end the command with `| sh -s -- --all-displays`. To save the file without changing your desktop, use `| sh -s -- --download-only`. Either option can follow `--clock`.
+| Action | Solar | Clock |
+| --- | --- | --- |
+| Set the primary display | `sh` | `sh -s clock` |
+| Set all displays | `sh -s all` | `sh -s clock all` |
+| Save without applying | `sh -s download` | `sh -s clock download` |
+
+The [installer](install.sh) saves one HEIC in `~/Pictures/Workshop/` and checks its SHA-256. It reuses a matching file and leaves a different file at the same path alone. No `sudo`, developer tools, or background app required.
 
 If macOS shows a still, select **Dynamic** in **System Settings → Wallpaper**. To uninstall, select another wallpaper and delete the downloaded HEIC.
 

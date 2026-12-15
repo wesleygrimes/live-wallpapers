@@ -3,13 +3,15 @@ set -eu
 
 usage() {
     cat <<'HELP'
-Usage: sh install.sh [--clock] [--all-displays | --download-only]
+Usage: sh install.sh [clock] [all | download]
 
 By default, install Workshop Solar and set it on the primary display.
-  --clock          Use the fixed local-time schedule.
-  --all-displays   Apply to every connected display.
-  --download-only  Save the verified HEIC without changing the desktop.
-  -h, --help       Show this help.
+  clock      Use the fixed local-time schedule.
+  all        Apply to every connected display.
+  download   Save the verified HEIC without changing the desktop.
+  help       Show this help.
+
+When piping from curl, use "sh -s all" or "sh -s clock all".
 HELP
 }
 
@@ -53,10 +55,16 @@ main() {
     mode=primary
     for arg in "$@"; do
         case "$arg" in
-            --clock) variant=Clock ;;
-            --all-displays) [ "$mode" != download ] || fail 'Choose one display mode.'; mode=all ;;
-            --download-only) [ "$mode" != all ] || fail 'Choose one display mode.'; mode=download ;;
-            -h|--help) usage; exit 0 ;;
+            clock|--clock) variant=Clock ;;
+            all|--all-displays)
+                [ "$mode" != download ] || fail 'Choose either all or download.'
+                mode=all
+                ;;
+            download|--download-only)
+                [ "$mode" != all ] || fail 'Choose either all or download.'
+                mode=download
+                ;;
+            help|-h|--help) usage; exit 0 ;;
             *) usage >&2; fail "Unknown option $arg" ;;
         esac
     done
