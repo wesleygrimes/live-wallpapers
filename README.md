@@ -7,13 +7,13 @@ Morning light falls across the workbench, shifts toward the table saw in the aft
 Paste this into Terminal for **Workshop Solar on your primary display**.
 
 ```sh
-curl -fsSL https://github.com/wesleygrimes/workshop-dynamic-wallpaper/raw/main/install.sh | sh
+curl -fsSL https://github.com/wesleygrimes/workshop-dynamic-wallpaper/raw/HEAD/install.sh | sh
 ```
 
 For **Workshop Solar on all displays**, use this command.
 
 ```sh
-curl -fsSL https://github.com/wesleygrimes/workshop-dynamic-wallpaper/raw/main/install.sh | sh -s all
+curl -fsSL https://github.com/wesleygrimes/workshop-dynamic-wallpaper/raw/HEAD/install.sh | sh -s all
 ```
 
 For a fixed schedule or a download only, replace the part after the pipe (`|`).
