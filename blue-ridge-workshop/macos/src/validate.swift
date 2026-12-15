@@ -115,5 +115,5 @@ func check(_ path: String, _ key: String) throws {
   require(hashes.count == 16, "distinct pictures")
   print(path, "PASS")
 }
-try check("Workshop-Solar.heic", "solar")
-try check("Workshop-Clock.heic", "h24")
+try check("blue-ridge-workshop-solar.heic", "solar")
+try check("blue-ridge-workshop-clock.heic", "h24")

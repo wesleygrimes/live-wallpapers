@@ -89,5 +89,5 @@ func encode(_ kind: String, _ path: String, _ quality: Double) throws {
   precondition(CGImageDestinationFinalize(dest), "encoding failed")
   print("Saved", path)
 }
-try encode("solar", "Workshop-Solar.heic", 0.91)
-try encode("h24", "Workshop-Clock.heic", 0.91)
+try encode("solar", "blue-ridge-workshop-solar.heic", 0.91)
+try encode("h24", "blue-ridge-workshop-clock.heic", 0.91)
